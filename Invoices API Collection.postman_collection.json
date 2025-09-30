@@ -1,0 +1,167 @@
+{
+	"info": {
+		"_postman_id": "70959164-48aa-4e97-bf8e-13fcd80bc22f",
+		"name": "Invoices API Collection",
+		"description": "Collection for testing Invoices API endpoints",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48891603",
+		"_collection_link": "https://patdiletx-1049352.postman.co/workspace/0138430b-85ca-4540-8041-2374b59bab7f/collection/48891603-70959164-48aa-4e97-bf8e-13fcd80bc22f?action=share&source=collection_link&creator=48891603"
+	},
+	"item": [
+		{
+			"name": "Get All Invoices",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{apiKey}}"
+					}
+				],
+				"url": {
+					"raw": "{{baseUrl}}/api/invoices",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"invoices"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Invoices by Buyer RUT",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{apiKey}}"
+					}
+				],
+				"url": {
+					"raw": "{{baseUrl}}/api/invoices/buyer/11488103-1",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"invoices",
+						"buyer",
+						"11488103-1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Top Buyer",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{apiKey}}"
+					}
+				],
+				"url": {
+					"raw": "{{baseUrl}}/api/invoices/top-buyer",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"invoices",
+						"top-buyer"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Buyers Purchases Summary",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{apiKey}}"
+					}
+				],
+				"url": {
+					"raw": "{{baseUrl}}/api/invoices/buyers-summary",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"invoices",
+						"buyers-summary"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Invoices Grouped by Comuna",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{apiKey}}"
+					}
+				],
+				"url": {
+					"raw": "{{baseUrl}}/api/invoices/grouped-by-comuna",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"invoices",
+						"grouped-by-comuna"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Invoices by Comuna",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "X-API-Key",
+						"value": "{{apiKey}}"
+					}
+				],
+				"url": {
+					"raw": "{{baseUrl}}/api/invoices/comuna/65",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"api",
+						"invoices",
+						"comuna",
+						"65"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:5266"
+		},
+		{
+			"key": "apiKey",
+			"value": "InvoicesAPI-2025-SecureKey-TestConsalud"
+		}
+	]
+}

@@ -1,0 +1,37 @@
+### Variables
+@baseUrl = http://localhost:5266
+@apiKey = InvoicesAPI-2025-SecureKey-TestConsalud
+
+### 1. Get All Invoices
+GET {{baseUrl}}/api/invoices
+X-API-Key: {{apiKey}}
+
+###
+
+### 2. Get Invoices by Buyer RUT
+GET {{baseUrl}}/api/invoices/buyer/11488103-1
+X-API-Key: {{apiKey}}
+
+###
+
+### 3. Get Top Buyer
+GET {{baseUrl}}/api/invoices/top-buyer
+X-API-Key: {{apiKey}}
+
+###
+
+### 4. Get Buyers Purchases Summary
+GET {{baseUrl}}/api/invoices/buyers-summary
+X-API-Key: {{apiKey}}
+
+###
+
+### 5. Get Invoices Grouped by Comuna
+GET {{baseUrl}}/api/invoices/grouped-by-comuna
+X-API-Key: {{apiKey}}
+
+###
+
+### 6. Get Invoices by Comuna (65)
+GET {{baseUrl}}/api/invoices/comuna/65
+X-API-Key: {{apiKey}}
